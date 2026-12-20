@@ -87,8 +87,7 @@ nav a:hover {
     display: flex;
     align-items: center;
     padding: 70px 0;
-    background:
-    radial-gradient(circle at 85% 40%, rgba(56,189,248,.10), transparent 35%);
+    background: radial-gradient(circle at 85% 40%, rgba(56,189,248,.10), transparent 35%);
 }
 
 .hero-content {
@@ -281,6 +280,10 @@ section {
     padding: 45px 20px;
 }
 
+.contact-box h3 {
+    margin-bottom: 10px;
+}
+
 .contact-box p {
     color: var(--muted);
     margin-bottom: 25px;
@@ -293,6 +296,16 @@ section {
     flex-wrap: wrap;
 }
 
+.whatsapp {
+    background: #25D366;
+    color: #071b10;
+}
+
+.email {
+    background: #f8fafc;
+    color: #111827;
+}
+
 footer {
     text-align: center;
     padding: 25px;
@@ -302,13 +315,23 @@ footer {
 }
 
 @keyframes slideUp {
-    from { opacity: 0; transform: translateY(30px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-12px); }
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
 }
 
 @media(max-width: 700px) {
@@ -361,7 +384,6 @@ footer {
 <nav>
     <div class="container nav-content">
         <div class="logo">Atif Khan.</div>
-
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
@@ -374,11 +396,9 @@ footer {
 </nav>
 
 <header class="hero container" id="home">
-
     <div class="hero-content">
 
         <div class="hero-text">
-
             <span class="tag">Professional Web Developer</span>
 
             <h1>
@@ -393,13 +413,8 @@ footer {
             </p>
 
             <div class="buttons">
-                <a href="#projects" class="btn primary">
-                    Explore My Work
-                </a>
-
-                <a href="#contact" class="btn secondary">
-                    Let's Work Together
-                </a>
+                <a href="#projects" class="btn primary">Explore My Work</a>
+                <a href="#contact" class="btn secondary">Let's Work Together</a>
             </div>
 
             <div class="stats">
@@ -407,24 +422,19 @@ footer {
                     <h3>Web</h3>
                     <p>Development</p>
                 </div>
-
                 <div class="stat">
                     <h3>Modern</h3>
                     <p>Design</p>
                 </div>
-
                 <div class="stat">
                     <h3>Responsive</h3>
                     <p>Websites</p>
                 </div>
             </div>
-
         </div>
 
         <div class="profile-area">
-            <img src="atif.jpg.jpeg"
-                 alt="Atif Khan"
-                 class="profile-pic">
+            <img src="atif.jpg.jpeg" alt="Atif Khan" class="profile-pic">
         </div>
 
     </div>
@@ -432,14 +442,8 @@ footer {
 
 <section id="about">
     <div class="container">
-
-        <h2 class="section-title">
-            About <span>Me</span>
-        </h2>
-
-        <p class="section-subtitle">
-            Get to know more about my work and approach.
-        </p>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-subtitle">Get to know more about my work and approach.</p>
 
         <div class="about-box">
             <p>
@@ -452,76 +456,48 @@ footer {
                 design with practical functionality.
             </p>
         </div>
-
     </div>
 </section>
 
 <section id="services">
     <div class="container">
-
-        <h2 class="section-title">
-            My <span>Services</span>
-        </h2>
-
-        <p class="section-subtitle">
-            Website solutions designed around your digital needs.
-        </p>
+        <h2 class="section-title">My <span>Services</span></h2>
+        <p class="section-subtitle">Website solutions designed around your digital needs.</p>
 
         <div class="grid">
-
             <div class="card">
                 <div class="card-icon">🌐</div>
                 <h3>Website Development</h3>
-                <p>
-                    Building clean and functional websites
-                    for personal and business use.
-                </p>
+                <p>Building clean and functional websites for personal and business use.</p>
             </div>
 
             <div class="card">
                 <div class="card-icon">📱</div>
                 <h3>Responsive Design</h3>
-                <p>
-                    Website layouts designed to work smoothly
-                    on mobile phones, tablets and desktops.
-                </p>
+                <p>Website layouts designed for mobile phones, tablets and desktops.</p>
             </div>
 
             <div class="card">
                 <div class="card-icon">🎨</div>
                 <h3>UI Design</h3>
-                <p>
-                    Creating modern and user-friendly
-                    website interfaces.
-                </p>
+                <p>Creating modern and user-friendly website interfaces.</p>
             </div>
 
             <div class="card">
                 <div class="card-icon">⚙️</div>
                 <h3>Website Updates</h3>
-                <p>
-                    Improving existing website layouts,
-                    content and visual presentation.
-                </p>
+                <p>Improving existing website layouts, content and visual presentation.</p>
             </div>
-
         </div>
     </div>
 </section>
 
 <section id="skills">
     <div class="container">
-
-        <h2 class="section-title">
-            Technical <span>Skills</span>
-        </h2>
-
-        <p class="section-subtitle">
-            Technologies and tools used in my web development work.
-        </p>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <p class="section-subtitle">Technologies and tools used in my web development work.</p>
 
         <div class="grid">
-
             <div class="card">
                 <div class="card-icon">💻</div>
                 <h3>HTML</h3>
@@ -545,31 +521,22 @@ footer {
                 <h3>VS Code</h3>
                 <p>Building and managing web development projects.</p>
             </div>
-
         </div>
     </div>
 </section>
 
 <section id="projects">
     <div class="container">
-
-        <h2 class="section-title">
-            Featured <span>Project</span>
-        </h2>
-
-        <p class="section-subtitle">
-            A selection of my public web development work.
-        </p>
+        <h2 class="section-title">Featured <span>Project</span></h2>
+        <p class="section-subtitle">A selection of my public web development work.</p>
 
         <div class="grid">
-
             <div class="card">
                 <div class="card-icon">🚀</div>
                 <h3>Personal Portfolio Website</h3>
                 <p>
-                    A modern personal portfolio website
-                    showcasing my web development profile,
-                    skills and contact information.
+                    A modern personal portfolio website showcasing
+                    my web development profile, skills and contact information.
                 </p>
 
                 <a class="project-link"
@@ -578,30 +545,36 @@ footer {
                     View Live Website →
                 </a>
             </div>
-
         </div>
     </div>
 </section>
 
 <section id="contact">
     <div class="container">
-
-        <h2 class="section-title">
-            Let's <span>Connect</span>
-        </h2>
+        <h2 class="section-title">Let's <span>Connect</span></h2>
 
         <div class="contact-box">
-
             <h3>Have a Project in Mind?</h3>
 
             <p>
-                Let's discuss your ideas and create
-                something great together.
+                Let's discuss your ideas and create something great together.
+                Contact me through WhatsApp or Email.
             </p>
 
             <div class="social-links">
 
-                <a class="btn primary"
+                <a class="btn whatsapp"
+                   href="https://wa.me/923351120715"
+                   target="_blank">
+                    WhatsApp Me
+                </a>
+
+                <a class="btn email"
+                   href="mailto:dmtdyno@gmail.com">
+                    Email Me
+                </a>
+
+                <a class="btn secondary"
                    href="https://www.linkedin.com/in/atif-khan-959600457"
                    target="_blank">
                     LinkedIn
@@ -614,7 +587,6 @@ footer {
                 </a>
 
             </div>
-
         </div>
     </div>
 </section>
